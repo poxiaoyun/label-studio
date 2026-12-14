@@ -91,4 +91,6 @@ jobs:
 
       - name: Clean up ephemeral credentials
         if: always()
-        run: rm -rf "${RUNNER_TEMP}/docker-config" "${BUILDX_CACHE_DIR}-new"
+        run: |
+          rm -rf "${BUILDX_CACHE_DIR}-new"
+          rm -f "${RUNNER_TEMP}/docker-config/config.json"
