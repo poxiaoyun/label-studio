@@ -32,8 +32,8 @@ env:
 
 jobs:
   build:
-    # The k8s01-cd runner pool already carries docker + buildx.
-    runs-on: [self-hosted, Linux, X64, k8s01-cd]
+    # Self-hosted Linux/X64 runner pool already carries docker + buildx.
+    runs-on: [self-hosted, Linux, X64]
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
